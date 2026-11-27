@@ -40,13 +40,17 @@ skills/human-behavior-causal-analysis/
 ## 内容
 
 - `skills/human-behavior-causal-analysis/SKILL.md`：触发条件、操作流程、边界和质量检验。
-- `skills/human-behavior-causal-analysis/references/`：五层生成链、假设验证、自主演化和安全边界。
+- `skills/human-behavior-causal-analysis/references/`：因果模型、理论镜头、假设验证、自主演化、安全边界和研究阅读地图。
 - `skills/human-behavior-causal-analysis/templates/`：案例分析与行为实验模板。
-- `skills/human-behavior-causal-analysis/examples/`：多假设分析示例，人物与情境均为虚构。
+- `skills/human-behavior-causal-analysis/examples/`：个体行为与团队情境的多假设示例，均为虚构。
 
 ## 版本
 
-当前版本：1.0.0。修订记录见 [CHANGELOG.md](CHANGELOG.md)。
+当前版本：1.1.0。修订记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+## 理论与研究来源
+
+研究和开源项目的选择理由、限制及阅读顺序见 [研究与项目阅读地图](skills/human-behavior-causal-analysis/references/research-reading-map.md)。实际分析镜头见 [认知与行为分析镜头](skills/human-behavior-causal-analysis/references/analysis-lenses.md)。本项目只整合这些来源中的分析启发，不声称它们共同构成已验证的统一理论。
 
 ## 贡献
 
