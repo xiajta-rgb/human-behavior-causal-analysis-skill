@@ -13,7 +13,7 @@
 ### Soar
 
 - [Soar 官方网站](https://soar.eecs.umich.edu/)；[Soar 开源代码仓库](https://github.com/SoarGroup/Soar)：用于建立具有智能行为的系统的通用认知架构。
-- Laird, J. E. (2012). [*The Soar Cognitive Architecture*](https://mitpress.mit.edu/9780262122962/the-soar-cognitive-architecture/). MIT Press.
+- Laird, J. E. (2012). [*The Soar Cognitive Architecture*](https://doi.org/10.7551/mitpress/7688.001.0001). MIT Press.
 - **借鉴方式：**学习如何把目标、决策、知识和学习写成可追踪的过程，而不是只用人格标签描述结果。
 - **边界：**Soar 的目标是计算架构与智能系统研究；借用其建模方式不等于证明人类心理与某一 AI 架构完全相同。
 
